@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+tensorflow
+pandas
+scikit-learn
+python-dotenv
+google-api-python-client
+streamlit
+requests
+plotly
